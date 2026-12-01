@@ -1,13 +1,6 @@
-int	ft_isprint(char *str)
+int	ft_isprint(int c)
 {
-	int	i;
-
-	i = 0;
-	while (str[i])
-	{
-		if (!(str[1] >= 32 && str[i] <= 127))
+	if (!(c >= 32 && c <= 127))
 			return (0);
-		i++;
-	}
 	return (1);
 }
